@@ -1,0 +1,72 @@
+.component-node {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  min-width: 200px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.component-node.selected {
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.4);
+  border-width: 3px;
+}
+
+.node-header {
+  padding: 10px 12px;
+  color: white;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.node-title {
+  font-weight: 600;
+  font-size: 14px;
+  flex: 1;
+}
+
+.config-button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.config-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.node-body {
+  padding: 12px;
+}
+
+.node-category {
+  font-size: 11px;
+  color: #666;
+  text-transform: capitalize;
+  margin-bottom: 4px;
+}
+
+.node-params-count {
+  font-size: 11px;
+  color: #999;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+.node-handle {
+  width: 12px;
+  height: 12px;
+  background-color: #667eea;
+  border: 2px solid white;
+}
+
+.node-handle:hover {
+  background-color: #764ba2;
+}
